@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>studio.kohbolt — maquette éditoriale v0</title>
+  <meta name="description" content="Maquette de travail, faux texte. Ne pas indexer.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=zodiak@400,401&f[]=satoshi@300,400,500,700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">Voir</span></div>
+
+  <!-- ============ EN-TÊTE ============ -->
+  <header class="header">
+    <a href="#" class="logo" aria-label="studio.kohbolt, accueil">studio<span class="logo__dot">.</span>kohbolt</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#forfaits">Forfaits</a>
+      <a href="#travaux">Travaux</a>
+      <a href="#studio">Studio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="lang" type="button" aria-label="Switch to English">EN</button>
+  </header>
+
+  <main id="contenu">
+    <!-- ============ 01 HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 class="hero__title" id="hero-title">
+        <span class="line"><span class="line__in"><span class="t-thin">Lorem</span> <em class="t-serif">ipsum</em></span></span>
+        <span class="line"><span class="line__in"><span class="t-heavy">dolor</span> <span class="inline-sticker" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#spark"/></svg></span> <em class="t-serif">sit</em></span></span>
+        <span class="line"><span class="line__in"><span class="t-heavy">amet</span><span class="t-accent">.</span></span></span>
+      </h1>
+
+      <div class="hero__foot">
+        <p class="hero__sub" data-reveal>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor, ut labore et dolore magna aliqua.</p>
+        <a href="#contact" class="badge" aria-label="Lorem ipsum : obtenir mon audit gratuit" data-cursor="Go">
+          <svg class="badge__ring" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+            <text><textPath href="#circle">Audit gratuit ✦ Lorem ipsum ✦ Audit gratuit ✦ Lorem ipsum ✦</textPath></text>
+          </svg>
+          <span class="badge__arrow" aria-hidden="true">↘</span>
+        </a>
+      </div>
+
+      <!-- autocollants -->
+      <svg class="sticker sticker--a" viewBox="0 0 100 100" aria-hidden="true"><use href="#spark"/></svg>
+      <svg class="sticker sticker--b" viewBox="0 0 120 120" aria-hidden="true"><use href="#moon"/></svg>
+      <svg class="sticker sticker--c" viewBox="0 0 120 120" aria-hidden="true"><use href="#lantern"/></svg>
+    </section>
+
+    <!-- ============ 02 QU'EST-CE QUI VOUS AMÈNE ============ -->
+    <section class="needs" aria-labelledby="needs-title">
+      <div class="section-head">
+        <p class="eyebrow">(01) Qu'est-ce qui vous amène ?</p>
+        <h2 class="h2" id="needs-title" data-split><span class="t-heavy">Lorem</span> <em class="t-serif">ipsum dolor</em> <span class="t-heavy">sit&nbsp;?</span></h2>
+      </div>
+      <ul class="needs__list" role="list">
+        <li><a href="#forfaits" class="need" data-cursor="Voir">
+          <span class="need__num">01</span>
+          <span class="need__text">« Lorem ipsum dolor sit amet. »</span>
+          <span class="need__meta"><span>Essentiel</span><span>4 500 $</span></span>
+          <span class="need__arrow" aria-hidden="true">→</span>
+        </a></li>
+        <li><a href="#forfaits" class="need" data-cursor="Voir">
+          <span class="need__num">02</span>
+          <span class="need__text">« Consectetur adipiscing, sed do. »</span>
+          <span class="need__meta"><span>Croissance</span><span>9 000 $</span></span>
+          <span class="need__arrow" aria-hidden="true">→</span>
+        </a></li>
+        <li><a href="#forfaits" class="need" data-cursor="Voir">
+          <span class="need__num">03</span>
+          <span class="need__text">« Eiusmod tempor incididunt. »</span>
+          <span class="need__meta"><span>Audit complet</span><span>800 $</span></span>
+          <span class="need__arrow" aria-hidden="true">→</span>
+        </a></li>
+        <li><a href="#forfaits" class="need" data-cursor="Voir">
+          <span class="need__num">04</span>
+          <span class="need__text">« Ut labore et dolore, vite. »</span>
+          <span class="need__meta"><span>Lancement</span><span>1 600 $</span></span>
+          <span class="need__arrow" aria-hidden="true">→</span>
+        </a></li>
+      </ul>
+    </section>
+
+    <!-- ============ 03 FORFAITS ============ -->
+    <section class="plans is-light" id="forfaits" aria-labelledby="plans-title">
+      <div class="section-head section-head--split">
+        <p class="eyebrow">(02) Nos forfaits</p>
+        <h2 class="h2" id="plans-title" data-split><span class="t-heavy">Lorem</span> <em class="t-serif">ipsum</em><br><span class="t-heavy">dolor sit.</span></h2>
+        <p class="lede" data-reveal>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Le prix affiché est le prix payé.</p>
+      </div>
+      <div class="plans__rows">
+        <article class="plan" data-reveal>
+          <h3 class="plan__name"><em>Audit éclair</em></h3>
+          <p class="plan__desc">Lorem ipsum dolor sit amet, consectetur adipiscing.</p>
+          <p class="plan__delay">1 sem.</p>
+          <p class="plan__price">0&nbsp;$</p>
+        </article>
+        <article class="plan" data-reveal>
+          <h3 class="plan__name"><em>Lancement</em></h3>
+          <p class="plan__desc">Sed do eiusmod tempor incididunt ut labore.</p>
+          <p class="plan__delay">2 sem.</p>
+          <p class="plan__price">1&nbsp;600&nbsp;$</p>
+        </article>
+        <article class="plan plan--featured" data-reveal>
+          <h3 class="plan__name"><em>Essentiel</em> <span class="tag">Lorem</span></h3>
+          <p class="plan__desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+          <p class="plan__delay">4 sem.</p>
+          <p class="plan__price">4&nbsp;500&nbsp;$</p>
+        </article>
+        <article class="plan" data-reveal>
+          <h3 class="plan__name"><em>Croissance</em></h3>
+          <p class="plan__desc">Duis aute irure dolor in reprehenderit in voluptate velit.</p>
+          <p class="plan__delay">6–8 sem.</p>
+          <p class="plan__price">9&nbsp;000&nbsp;$</p>
+        </article>
+        <article class="plan" data-reveal>
+          <h3 class="plan__name"><em>Sur mesure</em></h3>
+          <p class="plan__desc">Excepteur sint occaecat cupidatat non proident.</p>
+          <p class="plan__delay">Soumission</p>
+          <p class="plan__price"><small>dès</small> 12&nbsp;000&nbsp;$</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 04 PREUVES ============ -->
+    <section class="proof" aria-labelledby="proof-title">
+      <p class="eyebrow">(03) On publie nos chiffres</p>
+      <h2 class="visually-hidden" id="proof-title">Preuves</h2>
+      <div class="proof__grid">
+        <div class="stat" data-reveal>
+          <p class="stat__num"><span data-count="2.5" data-decimals="1">2,5</span><em>s</em></p>
+          <p class="stat__cap">Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+        <div class="stat" data-reveal>
+          <p class="stat__num"><span data-count="11" data-decimals="0">11</span><em>s+</em></p>
+          <p class="stat__cap">Sed do eiusmod tempor incididunt ut labore.</p>
+        </div>
+        <div class="stat" data-reveal>
+          <p class="stat__num">QC<span class="t-accent">.</span></p>
+          <p class="stat__cap">Ut enim ad minim veniam, quis nostrud.</p>
+        </div>
+      </div>
+      <div class="logos" aria-label="Clients (faux logos)">
+        <div class="logos__track">
+          <span class="lg lg--1">Lorem&amp;Co</span><span class="lg lg--2">ipsum</span><span class="lg lg--3">DOLOR</span><span class="lg lg--4">Sit.amet</span><span class="lg lg--5">consectetur</span><span class="lg lg--6">ADIPISCING</span>
+          <span class="lg lg--1" aria-hidden="true">Lorem&amp;Co</span><span class="lg lg--2" aria-hidden="true">ipsum</span><span class="lg lg--3" aria-hidden="true">DOLOR</span><span class="lg lg--4" aria-hidden="true">Sit.amet</span><span class="lg lg--5" aria-hidden="true">consectetur</span><span class="lg lg--6" aria-hidden="true">ADIPISCING</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 TRAVAUX ============ -->
+    <section class="work" id="travaux" aria-labelledby="work-title">
+      <div class="section-head">
+        <p class="eyebrow">(04) Travaux</p>
+        <h2 class="h2" id="work-title" data-split><em class="t-serif">That's</em> <span class="t-heavy">lorem</span> <em class="t-serif">ipsum.</em></h2>
+      </div>
+      <ul class="work__list" role="list">
+        <li><a href="#" class="project" data-img="1" data-cursor="Voir"><span class="project__name">Lorem Boulangerie</span><span class="project__tags">Site vitrine · 2027</span><span class="project__result">+120 %</span></a></li>
+        <li><a href="#" class="project" data-img="2" data-cursor="Voir"><span class="project__name">Ipsum Plomberie</span><span class="project__tags">Croissance · 2027</span><span class="project__result">1,4 s</span></a></li>
+        <li><a href="#" class="project" data-img="3" data-cursor="Voir"><span class="project__name">Dolor Atelier</span><span class="project__tags">Lancement · 2027</span><span class="project__result">x4</span></a></li>
+        <li><a href="#" class="project" data-img="4" data-cursor="Voir"><span class="project__name">Sit Amet Café</span><span class="project__tags">Essentiel · 2027</span><span class="project__result">98/100</span></a></li>
+      </ul>
+      <div class="work__preview" aria-hidden="true">
+        <div class="work__img" data-i="1"></div><div class="work__img" data-i="2"></div><div class="work__img" data-i="3"></div><div class="work__img" data-i="4"></div>
+      </div>
+    </section>
+
+    <!-- ============ 06 PROCESSUS (défilement horizontal) ============ -->
+    <section class="process is-light" aria-labelledby="process-title">
+      <div class="process__pin">
+        <div class="process__intro">
+          <p class="eyebrow">(05) Comment ça marche</p>
+          <h2 class="h2" id="process-title"><span class="t-heavy">Lorem.</span><br><em class="t-serif">Ipsum.</em><br><span class="t-heavy">Dolor.</span></h2>
+        </div>
+        <div class="process__viewport"><ol class="process__track">
+          <li class="step"><span class="step__num">1</span><h3 class="step__title">Lorem ipsum <em>dolor</em></h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor.</p><span class="step__time">30 min</span></li>
+          <li class="step"><span class="step__num">2</span><h3 class="step__title">Consectetur <em>adipiscing</em></h3><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi.</p><span class="step__time">&lt; 1 sem.</span></li>
+          <li class="step"><span class="step__num">3</span><h3 class="step__title">Eiusmod <em>tempor</em></h3><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.</p><span class="step__time">2–8 sem.</span></li>
+        </ol></div>
+      </div>
+    </section>
+
+    <!-- ============ 07 TÉMOIGNAGE ============ -->
+    <section class="quote" aria-label="Témoignage">
+      <svg class="sticker sticker--d" viewBox="0 0 100 100" aria-hidden="true"><use href="#spark"/></svg>
+      <blockquote>
+        <p class="quote__text" data-split>« Lorem ipsum <em>dolor sit amet</em>, consectetur adipiscing elit, <span class="t-accent">x10</span> sed do eiusmod. »</p>
+        <footer class="quote__by"><strong>Lorem Ipsum</strong> — Dolor, Sit Amet inc.</footer>
+      </blockquote>
+    </section>
+
+    <!-- ============ 08 ÉQUIPE ============ -->
+    <section class="team" id="studio" aria-labelledby="team-title">
+      <div class="section-head section-head--split">
+        <p class="eyebrow">(06) Le studio</p>
+        <h2 class="h2" id="team-title" data-split><span class="t-heavy">Trois</span> <em class="t-serif">lorem,</em><br><span class="t-heavy">trois ipsum.</span></h2>
+        <p class="lede" data-reveal>Lorem ipsum dolor sit amet. Vous parlez à ceux qui font le travail.</p>
+      </div>
+      <div class="team__grid">
+        <figure class="member" data-reveal><div class="member__photo member__photo--1"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#spark"/></svg></div><figcaption><em>Lorem</em> Ipsum<span>Stratège</span></figcaption></figure>
+        <figure class="member" data-reveal><div class="member__photo member__photo--2"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#moon"/></svg></div><figcaption><em>Dolor</em> Sitamet<span>Designer</span></figcaption></figure>
+        <figure class="member" data-reveal><div class="member__photo member__photo--3"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#lantern"/></svg></div><figcaption><em>Consec</em> Tetur<span>Architecte TI</span></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ 09 ENGAGEMENTS (bandeau) ============ -->
+    <div class="marquee" aria-label="Nos engagements : prix fixe, vitesse garantie, le site vous appartient, accès direct">
+      <div class="marquee__track" aria-hidden="true">
+        <span>Prix fixe</span><i>✦</i><span><em>Vitesse garantie</em></span><i>✦</i><span>Le site vous appartient</span><i>✦</i><span><em>Accès direct</em></span><i>✦</i>
+        <span>Prix fixe</span><i>✦</i><span><em>Vitesse garantie</em></span><i>✦</i><span>Le site vous appartient</span><i>✦</i><span><em>Accès direct</em></span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ 10 FAQ ============ -->
+    <section class="faq is-light" aria-labelledby="faq-title">
+      <div class="section-head section-head--split">
+        <p class="eyebrow">(07) Questions fréquentes</p>
+        <h2 class="h2" id="faq-title" data-split><em class="t-serif">Lorem</em> <span class="t-heavy">ipsum&nbsp;?</span></h2>
+      </div>
+      <div class="faq__list">
+        <details><summary>Lorem ipsum dolor sit amet, consectetur&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></details>
+        <details><summary>Sed do eiusmod tempor incididunt&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></details>
+        <details><summary>Ut enim ad minim veniam, quis&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p></details>
+        <details><summary>Duis aute irure dolor in reprehenderit&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p></details>
+      </div>
+    </section>
+
+    <!-- ============ 11 APPEL FINAL ============ -->
+    <section class="cta" id="contact" aria-labelledby="cta-title">
+      <p class="eyebrow">(08) Contact</p>
+      <h2 class="cta__title" id="cta-title" data-split><span class="t-heavy">Lorem</span> <em class="t-serif">ipsum</em><br><span class="t-heavy">dolor</span> <em class="t-serif">sit&nbsp;?</em></h2>
+      <div class="cta__row">
+        <p class="lede" data-reveal>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sans engagement.</p>
+        <a href="mailto:bonjour@kohbolt.com" class="cta__btn" data-magnetic data-cursor="Go"><span>Obtenir mon<br>audit gratuit</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <p>Beauharnois, QC — hébergé ici.</p>
+      <p><a href="mailto:bonjour@kohbolt.com">bonjour@kohbolt.com</a></p>
+      <p>© 2027</p>
+    </div>
+    <p class="footer__mark" aria-hidden="true">studio<span class="t-accent">.</span>kohbolt</p>
+  </footer>
+
+  <!-- Formes des autocollants (placeholders en attendant le kobold du designer) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <radialGradient id="gloss" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".25" stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <symbol id="spark" viewBox="0 0 100 100"><path d="M50 2 C55 35 65 45 98 50 C65 55 55 65 50 98 C45 65 35 55 2 50 C35 45 45 35 50 2Z" fill="var(--accent)"/><path d="M50 2 C55 35 65 45 98 50 C65 55 55 65 50 98 C45 65 35 55 2 50 C35 45 45 35 50 2Z" fill="url(#gloss)"/></symbol>
+      <symbol id="moon" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="var(--cream)"/><circle cx="78" cy="48" r="44" fill="var(--ink)"/><circle cx="60" cy="60" r="54" fill="url(#gloss)"/></symbol>
+      <symbol id="lantern" viewBox="0 0 120 120"><rect x="22" y="22" width="76" height="76" rx="6" transform="rotate(12 60 60)" fill="var(--lime)"/><circle cx="60" cy="60" r="14" fill="var(--ink)"/><rect x="22" y="22" width="76" height="76" rx="6" transform="rotate(12 60 60)" fill="url(#gloss)"/></symbol>
+    </defs>
+  </svg>
+
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/SplitText.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
