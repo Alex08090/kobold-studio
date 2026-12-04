@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>studio.kohbolt — maquette hybride (typo Ouam × interface Adveris)</title>
+  <meta name="description" content="Maquette de travail, faux texte. Ne pas indexer.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <!-- Doublures gratuites des polices de Ouam :
+       Moderat Thin/Regular → Switzer ; Saol Display → Zodiak ; Sharp Grotesk 25 → Panchang -->
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@100,200,300,400,500&f[]=zodiak@400&f[]=panchang@500,800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="reel-cursor" aria-hidden="true">Voir la bobine</div>
+
+  <!-- ============ EN-TÊTE (deux étages, se cache en descendant) ============ -->
+  <header class="header" id="header">
+    <div class="header__util container">
+      <a href="#">Nos engagements</a>
+      <a href="#">Journal</a>
+      <a href="#">Carrières <span aria-hidden="true">↗</span></a>
+      <button type="button" class="header__lang" aria-label="Switch to English">EN</button>
+    </div>
+    <div class="header__main container">
+      <a href="#" class="logo" aria-label="studio.kohbolt, accueil">studio<span class="logo__dot">.</span>kohbolt</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <button type="button" class="nav__drop" aria-expanded="false" aria-controls="mega">Services <span class="nav__chev" aria-hidden="true">⌄</span></button>
+        <a href="#travaux">Travaux</a>
+        <a href="#approche">Studio</a>
+        <a href="#chiffres">Preuves</a>
+        <a href="#contact" class="btn btn--arrow"><span>Contact</span><i class="btn__circle" aria-hidden="true">→</i></a>
+      </nav>
+      <button type="button" class="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu"><span></span><span></span></button>
+    </div>
+    <div class="header__rule container" aria-hidden="true"></div>
+
+    <!-- Méga-menu : s'ouvre au clic -->
+    <div class="mega container" id="mega" hidden>
+      <div class="mega__col">
+        <p class="mega__brand">kohbolt<b>/web</b></p>
+        <p class="mega__title">Sites web<br>sur mesure</p>
+        <a href="#">Lorem ipsum vitrine</a><a href="#">Dolor boutique</a><a href="#">Sit amet multilingue</a><a href="#">Refonte</a>
+      </div>
+      <div class="mega__col">
+        <p class="mega__brand">kohbolt<b>/vite</b></p>
+        <p class="mega__title">Vitesse et<br>référencement</p>
+        <a href="#">Audit de vitesse</a><a href="#">Consectetur SEO</a><a href="#">Adipiscing local</a>
+      </div>
+      <div class="mega__col">
+        <p class="mega__brand">kohbolt<b>/soin</b></p>
+        <p class="mega__title">Hébergement<br>et entretien</p>
+        <a href="#">Hébergé au Québec</a><a href="#">Eiusmod mises à jour</a><a href="#">Tempor sauvegardes</a><a href="#">Incididunt soutien</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile plein écran (esprit Ouam) -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Navigation mobile">
+      <a href="#services">Services</a><a href="#travaux">Travaux</a><a href="#approche">Studio</a><a href="#contact">Contact</a>
+    </nav>
+    <p class="mobile-menu__foot">bonjour@kohbolt.com · EN</p>
+  </div>
+
+  <main id="contenu">
+    <!-- ============ 00 ACCROCHE ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="container hero__head">
+        <p class="hero__title" id="hero-title" aria-label="Lorem ipsum, studio dolor, tempor, labore">
+          <span class="hero__line hero__line--grey" aria-hidden="true">
+            <span class="f-thin" data-word>Lorem</span>
+            <span class="f-serif" data-word>ipsum</span>
+            <svg class="inline-sticker" viewBox="0 0 100 100"><use href="#spark"/></svg>
+            <span class="f-thin" data-word>studio</span>
+          </span>
+          <span class="hero__line hero__rotator" aria-hidden="true">
+            <span class="rot__word is-on f-wide">dolor</span>
+            <span class="rot__word f-wide">tempor</span>
+            <span class="rot__word f-wide">labore</span>
+          </span>
+        </p>
+        <h1 class="hero__sub">Studio web artisan au Québec : lorem ipsum dolor sit amet et sites qui chargent en moins de 2,5&nbsp;s.</h1>
+      </div>
+
+      <div class="container">
+        <div class="reel" data-reel>
+          <button type="button" class="reel__inner" aria-label="Voir la bobine (maquette : aucune vidéo)">
+            <svg class="reel__stars" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <g fill="#f6f4ef">
+                <circle cx="120" cy="90" r="1.6"/><circle cx="340" cy="210" r="1.1"/><circle cx="520" cy="60" r="1.4"/><circle cx="760" cy="160" r="1"/><circle cx="980" cy="80" r="1.8"/><circle cx="1180" cy="240" r="1.2"/><circle cx="1400" cy="120" r="1.5"/><circle cx="1520" cy="300" r="1"/><circle cx="220" cy="380" r="1.2"/><circle cx="640" cy="330" r="1.6"/><circle cx="880" cy="420" r="1.1"/><circle cx="1080" cy="360" r="1.4"/><circle cx="1300" cy="460" r="1.2"/><circle cx="90" cy="560" r="1.5"/><circle cx="430" cy="520" r="1"/><circle cx="1460" cy="600" r="1.6"/>
+              </g>
+            </svg>
+            <svg class="reel__sticker" viewBox="0 0 120 120" aria-hidden="true"><use href="#lantern"/></svg>
+            <span class="reel__caption">Bobine 2027 · 0:45</span>
+            <span class="reel__mobile-pill" aria-hidden="true">Voir la bobine</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 INTRO ============ -->
+    <section class="intro container" aria-labelledby="intro-title">
+      <div class="intro__main">
+        <h2 class="intro__title" id="intro-title">Depuis 2026, lorem ipsum accompagne les entreprises d'ici, <span class="f-serif">avec un prix fixe et des chiffres publiés.</span></h2>
+        <a href="#travaux" class="btn">Nos réalisations</a>
+        <svg class="intro__sticker" viewBox="0 0 100 100" aria-hidden="true"><use href="#spark"/></svg>
+        <p class="intro__text">Nous créons des sites sur mesure, rapides et hébergés au Québec. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <aside class="intro__latest" aria-label="Notre dernière réalisation">
+        <p class="label"><span class="dot" aria-hidden="true"></span>Notre dernière réalisation</p>
+        <a href="#travaux" class="latest">
+          <span class="latest__img shot-art shot-art--1" aria-hidden="true"><span>LB.</span></span>
+          <span class="latest__name">Lorem Boulangerie</span>
+        </a>
+      </aside>
+    </section>
+
+    <!-- ============ 02 PORTFOLIO ============ -->
+    <section class="work container" id="travaux" aria-labelledby="work-title">
+      <div class="work__head">
+        <h2 class="h-section" id="work-title"><span class="f-serif">Projets</span> <span class="f-wide">à la une</span></h2>
+        <a href="#" class="btn">Voir les études de cas</a>
+      </div>
+      <ul class="work__grid" role="list">
+        <li><a href="#" class="card">
+          <h3 class="card__name">Lorem Boulangerie</h3><p class="card__desc">Site vitrine, commandes en ligne · 1,4 s</p>
+          <span class="shot"><span class="shot__img shot-art shot-art--1"><span>LB.</span></span></span></a></li>
+        <li><a href="#" class="card">
+          <h3 class="card__name">Ipsum Plomberie</h3><p class="card__desc">Refonte et référencement local · +120 %</p>
+          <span class="shot"><span class="shot__img shot-art shot-art--2"><span>IP</span></span></span></a></li>
+        <li><a href="#" class="card">
+          <h3 class="card__name">Dolor Atelier</h3><p class="card__desc">Boutique en ligne sur mesure · x4</p>
+          <span class="shot"><span class="shot__img shot-art shot-art--3"><span>DA—</span></span></span></a></li>
+        <li><a href="#" class="card">
+          <h3 class="card__name">Sit Amet Café</h3><p class="card__desc">Site bilingue · 98/100 en performance</p>
+          <span class="shot"><span class="shot__img shot-art shot-art--4"><span>S.A.</span></span></span></a></li>
+        <li><a href="#" class="card">
+          <h3 class="card__name">Consectetur Notaires</h3><p class="card__desc">Prise de rendez-vous · 0,9 s</p>
+          <span class="shot"><span class="shot__img shot-art shot-art--5"><span>CN</span></span></span></a></li>
+        <li><a href="#" class="card">
+          <h3 class="card__name">Adipiscing Ferme</h3><p class="card__desc">Lancement, autocueillette · 2 sem.</p>
+          <span class="shot"><span class="shot__img shot-art shot-art--6"><span>AF.</span></span></span></a></li>
+      </ul>
+    </section>
+
+    <!-- ============ 03 SERVICES (sombre, pastilles) ============ -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="services-title">Services</h2>
+        <div class="srv">
+          <p class="srv__brand">kohbolt<b>/web</b></p>
+          <div class="srv__body">
+            <h3 class="srv__title"><span class="f-serif">Sites web</span> sur mesure</h3>
+            <ul class="pills" role="list"><li><a href="#">Site vitrine</a></li><li><a href="#">Boutique en ligne</a></li><li><a href="#">Site bilingue</a></li><li><a href="#">Refonte</a></li><li><a href="#">Lorem ipsum</a></li></ul>
+          </div>
+        </div>
+        <div class="srv">
+          <p class="srv__brand">kohbolt<b>/vite</b></p>
+          <div class="srv__body">
+            <h3 class="srv__title"><span class="f-serif">Vitesse</span> et référencement</h3>
+            <ul class="pills" role="list"><li><a href="#">Audit de vitesse</a></li><li><a href="#">Référencement local</a></li><li><a href="#">Fiche Google</a></li><li><a href="#">Dolor sit</a></li></ul>
+          </div>
+        </div>
+        <div class="srv">
+          <p class="srv__brand">kohbolt<b>/soin</b></p>
+          <div class="srv__body">
+            <h3 class="srv__title"><span class="f-serif">Hébergement</span> et entretien</h3>
+            <ul class="pills" role="list"><li><a href="#">Hébergé au Québec</a></li><li><a href="#">Mises à jour</a></li><li><a href="#">Sauvegardes</a></li><li><a href="#">Soutien direct</a></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 BANDEAU ============ -->
+    <div class="marquee" aria-label="Prix fixe, site hébergé au Québec, moins de 2,5 secondes, le site vous appartient">
+      <div class="marquee__track" aria-hidden="true">
+        <span>Prix fixe <i>•</i> <em>Hébergé au Québec</em> <i>•</i> Moins de 2,5 s <i>•</i> <em>Le site vous appartient</em> <i>•</i>&nbsp;</span>
+        <span>Prix fixe <i>•</i> <em>Hébergé au Québec</em> <i>•</i> Moins de 2,5 s <i>•</i> <em>Le site vous appartient</em> <i>•</i>&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ============ 05 CHIFFRES ============ -->
+    <section class="figures container" id="chiffres" aria-label="Chiffres clés">
+      <div class="figures__row">
+        <p class="fig"><span class="fig__label">Fondé en</span><span class="fig__num f-wide" data-count="2026">2026</span></p>
+        <p class="fig fig--right"><span class="fig__num f-wide" data-count="3">3</span><span class="fig__label">artisans, zéro sous-traitant</span></p>
+      </div>
+      <div class="figures__row figures__row--center">
+        <p class="fig"><span class="fig__num f-wide"><span data-count="2.5" data-decimals="1">2,5</span><small class="f-serif">s</small></span><span class="fig__label">temps de chargement visé, au maximum</span></p>
+      </div>
+    </section>
+
+    <!-- ============ 06 CLIENTS ============ -->
+    <section class="clients container" aria-labelledby="clients-title">
+      <h2 class="h-section h-section--sm" id="clients-title"><span class="f-serif">Parmi</span> nos clients</h2>
+      <ul class="clients__wall" role="list" aria-label="Clients (faux logos)">
+        <li class="lg lg--a">Lorem&amp;Co</li><li class="lg lg--b">ipsum</li><li class="lg lg--c">DOLOR</li><li class="lg lg--d">Sit.amet</li><li class="lg lg--e">consectetur</li><li class="lg lg--f">ADIPISCING</li>
+        <li class="lg lg--c">ELIT</li><li class="lg lg--a">Sed&nbsp;Do</li><li class="lg lg--f">EIUSMOD</li><li class="lg lg--b">tempor</li><li class="lg lg--d">Incidi.dunt</li><li class="lg lg--e">labore</li>
+      </ul>
+    </section>
+
+    <!-- ============ 07 APPROCHE (3 cartes décalées) ============ -->
+    <section class="approach container" id="approche" aria-labelledby="approach-title">
+      <h2 class="visually-hidden" id="approach-title">Notre approche</h2>
+      <article class="acard">
+        <h3 class="acard__title"><span class="f-serif">Lorem ipsum</span> vos enjeux, en mots simples.</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vous parlez à ceux qui font le travail, pas à un chargé de compte.</p>
+        <span class="pin" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#spark"/></svg></span>
+      </article>
+      <article class="acard acard--low">
+        <h3 class="acard__title"><span class="f-serif">Trois métiers,</span> une seule équipe.</h3>
+        <p>Un stratège, un designer, un architecte TI. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <span class="pin pin--top" aria-hidden="true"><svg viewBox="0 0 120 120"><use href="#moon"/></svg></span>
+      </article>
+      <article class="acard">
+        <h3 class="acard__title"><span class="f-serif">Prix fixe,</span> écrit avant de commencer.</h3>
+        <p>Ut enim ad minim veniam, quis nostrud exercitation. Le prix affiché est le prix payé.</p>
+        <span class="pin" aria-hidden="true"><svg viewBox="0 0 120 120"><use href="#lantern"/></svg></span>
+      </article>
+    </section>
+
+    <!-- ============ 08 APPEL FINAL ============ -->
+    <section class="cta container" id="contact" aria-labelledby="cta-title">
+      <h2 class="cta__title" id="cta-title"><span class="f-thin">On en</span> <span class="f-serif">jase</span><br><span class="f-wide">lorem&nbsp;?</span></h2>
+      <div class="cta__side">
+        <p>Trente minutes, sans engagement. Lorem ipsum dolor sit amet, consectetur.</p>
+        <a href="mailto:bonjour@kohbolt.com" class="btn btn--arrow btn--solid"><span>Prendre rendez-vous</span><i class="btn__circle" aria-hidden="true">→</i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <p>Beauharnois, QC — hébergé ici.</p>
+      <p><a href="mailto:bonjour@kohbolt.com">bonjour@kohbolt.com</a></p>
+      <p>© 2027</p>
+    </div>
+    <p class="footer__mark f-wide" aria-hidden="true">studio<span class="logo__dot">.</span>kohbolt</p>
+  </footer>
+
+  <!-- Formes des autocollants (provisoires en attendant le kobold du designer) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="spark" viewBox="0 0 100 100"><path d="M50 2 C55 35 65 45 98 50 C65 55 55 65 50 98 C45 65 35 55 2 50 C35 45 45 35 50 2Z" fill="var(--accent)"/></symbol>
+      <symbol id="moon" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="var(--ink)"/><circle cx="78" cy="48" r="40" fill="var(--accent-pale)"/></symbol>
+      <symbol id="lantern" viewBox="0 0 120 120"><rect x="22" y="22" width="76" height="76" rx="6" transform="rotate(12 60 60)" fill="var(--accent-pale)"/><circle cx="60" cy="60" r="14" fill="var(--accent)"/></symbol>
+    </defs>
+  </svg>
+
+  <script src="../vendor/gsap.min.js" defer></script>
+  <script src="../vendor/ScrollTrigger.min.js" defer></script>
+  <script src="../vendor/SplitText.min.js" defer></script>
+  <script src="../vendor/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
