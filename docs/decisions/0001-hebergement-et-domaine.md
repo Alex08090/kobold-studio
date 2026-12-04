@@ -7,7 +7,7 @@
 
 ## Contexte
 
-Kobold doit héberger son propre site, puis les sites des clients abonnés
+Kohbolt doit héberger son propre site, puis les sites des clients abonnés
 (abonnement Gardien à 79 $/mois, voir la page Notion « Offre & grille tarifaire »).
 « Notre propre serveur » est un argument de vente.
 
@@ -43,9 +43,9 @@ prix promotionnels de première année : comparer le prix de renouvellement.
 ## Décision
 
 **L'équipe choisit OVHcloud** : un VPS dans le centre de données de Beauharnois
-(Québec) comme serveur d'hébergement de Kobold et des sites clients. Les noms de
+(Québec) comme serveur d'hébergement de Kohbolt et des sites clients. Les noms de
 domaine sont aussi pris chez OVHcloud, pour n'avoir qu'un fournisseur et qu'une
-facture (.ca : environ 9,99 $ la première année, 14,99 $ au renouvellement).
+facture. **Domaine retenu : `kohbolt.com`** (marque « studio.kohbolt », décidée le 2026-12-04).
 
 Reste à confirmer par l'architecte TI :
 
@@ -85,7 +85,7 @@ Le choix du système, du serveur web et de l'outillage reste à l'architecte TI.
 ## Questions ouvertes
 
 - [ ] L'architecte TI a-t-il déjà une préférence ou de l'expérience avec un fournisseur ?
-- [ ] Nom de domaine exact : `koboldstudio.ca` ? `kobold.studio` ? (vérifier la disponibilité)
+- [x] Nom de domaine : `kohbolt.com` (décidé le 2026-12-04). À envisager : `kohbolt.ca` en protection.
 - [ ] Valider avec une ressource juridique ce qu'on peut promettre au sujet de la Loi 25.
 
 ## Sources

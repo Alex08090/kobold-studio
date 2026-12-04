@@ -1,12 +1,12 @@
 ---
-name: kobold-voix
-description: Voix de marque de Kobold Studio. À utiliser pour rédiger ou réviser tout texte public ou destiné à un client de Kobold Studio — pages du site, publications et scripts de réels, courriels de prospection, propositions, audits, bios — ou quand on demande si un texte « sonne Kobold ».
+name: kohbolt-voix
+description: Voix de marque de studio.kohbolt. À utiliser pour rédiger ou réviser tout texte public ou destiné à un client de studio.kohbolt — pages du site, publications et scripts de réels, courriels de prospection, propositions, audits, bios — ou quand on demande si un texte « sonne Kohbolt ».
 ---
 
-# Voix de marque Kobold Studio
+# Voix de marque studio.kohbolt
 
 > Version v0, à valider par l'équipe. La source est la page Notion
-> « Voix de marque » du QG Kobold ; si elle diverge, la page Notion fait foi
+> « Voix de marque » du QG Kohbolt ; si elle diverge, la page Notion fait foi
 > et ce fichier doit être mis à jour.
 
 ## En une phrase
