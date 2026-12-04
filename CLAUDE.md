@@ -28,6 +28,7 @@ Le dépôt GitHub s'appelle encore `kobold-studio` (ancien nom de travail).
 
 - Langue : français du Québec pour tout ce qui est rédigé (code commenté en français ou en anglais, au choix, mais constant par dossier).
 - Tout contenu public respecte la skill `kohbolt-voix`.
+- Toute interface (maquette, page, composant) respecte la skill `kohbolt-design`.
 - Toute décision technique structurante (hébergeur, framework, outil payant) → un ADR dans `docs/decisions/`, résumé aussi dans la base Notion « Décisions ».
 - Jamais de secrets (clés, mots de passe) dans le dépôt.
 - Petits commits clairs ; une branche par chantier.
