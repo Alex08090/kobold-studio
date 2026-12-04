@@ -1,6 +1,6 @@
 # 0001 — Hébergement et nom de domaine
 
-- **Statut :** Proposée (à trancher par l'architecte TI)
+- **Statut :** Acceptée (fournisseur choisi le 2026-12-04 ; détails techniques à l'architecte TI)
 - **Date :** 2026-12-03
 - **Décideurs :** architecte TI (décision), stratège et designer (consultés)
 - **Fiche Notion :** base « Décisions », fiche « Hébergement et nom de domaine »
@@ -40,7 +40,20 @@ le `.com` équivalent pour protéger la marque. Environ 10 à 18 $ par an par
 domaine selon le registraire (OVHcloud, GoDaddy, Hostinger, Dynadot…). Éviter les
 prix promotionnels de première année : comparer le prix de renouvellement.
 
-## Recommandation (à confirmer par l'architecte TI)
+## Décision
+
+**L'équipe choisit OVHcloud** : un VPS dans le centre de données de Beauharnois
+(Québec) comme serveur d'hébergement de Kobold et des sites clients. Les noms de
+domaine sont aussi pris chez OVHcloud, pour n'avoir qu'un fournisseur et qu'une
+facture (.ca : environ 9,99 $ la première année, 14,99 $ au renouvellement).
+
+Reste à confirmer par l'architecte TI :
+
+- le modèle de VPS (VPS-1 suffit pour démarrer ; VPS-2 si plusieurs sites clients) ;
+- l'ajout de Cloudflare gratuit devant le serveur (option D ci-dessous), ou non ;
+- l'endroit des sauvegardes hors serveur.
+
+## Recommandation initiale (pour mémoire)
 
 **Option D** : un VPS OVHcloud à Beauharnois comme serveur d'origine, avec
 Cloudflare en DNS et en cache, plus les domaines `.ca` et `.com` chez un
